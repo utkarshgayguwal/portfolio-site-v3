@@ -51,7 +51,7 @@ export const about = {
 
 export const skills = [
   { category: "Languages", icon: "code", items: ["PHP", "Python", "JavaScript", "SQL"] },
-  { category: "Frameworks", icon: "layers", items: ["Laravel", "Django", "FastAPI", "Flask", "React"] },
+  { category: "Frameworks", icon: "layers", items: ["Laravel", "Django", "FastAPI", "React"] },
   {
     category: "Backend & APIs",
     icon: "server",
@@ -69,7 +69,7 @@ export const skills = [
   },
   { category: "Testing", icon: "check", items: ["Pest", "PHPUnit", "pytest", "Playwright", "Postman"] },
   { category: "AI / LLM", icon: "spark", items: ["LLM API integration", "MCP", "Claude Code", "Codex", "Agentic tooling"] },
-  { category: "Version Control", icon: "branch", items: ["Git", "GitHub", "GitLab", "Bitbucket", "Agile / Scrum"] },
+  { category: "Version Control", icon: "branch", items: ["Git", "GitHub", "GitLab", "Bitbucket"] },
 ];
 
 export const experience = [
@@ -153,50 +153,52 @@ export const projects = [
     accent: "from-emerald-500 to-teal-600",
   },
   {
-    title: "Clickmart",
+    title: "laravel-smart-scaffold",
     type: "personal",
     description:
-      "Full-stack e-commerce demo with a Django + Postgres backend and React frontend, Dockerised and deployed to AWS behind Nginx via CI/CD.",
-    highlights: ["Full-stack", "Dockerised", "CI/CD to AWS"],
-    tech: ["Django", "React", "PostgreSQL", "Docker", "Nginx"],
+      "Open-source Laravel package that generates a full CRUD API stack from one Artisan command (make:crud): model, controller, migration, factory, form request, API resource, filter class and routes.",
+    highlights: ["Published on Packagist", "One command, full CRUD stack", "Laravel 10, 11 & 12"],
+    tech: ["PHP 8", "Laravel", "Composer", "Artisan"],
+    live: "https://packagist.org/packages/utkarshgayguwal/laravel-smart-scaffold",
+    liveLabel: "View on Packagist",
+    github: null,
+    accent: "from-red-500 to-orange-600",
+  },
+  {
+    title: "Automatic Issue Resolver",
+    type: "personal",
+    description:
+      "Agentic tool that pulls open issues, resolves each one on an isolated feature branch, runs the test suite and pushes only verified branches for review.",
+    highlights: ["LLM-powered agent", "Branch per issue", "Test-verified before push"],
+    tech: ["Python", "LLM APIs", "MCP", "Git"],
     live: null,
-    github: "https://github.com/utkarshgayguwal/django-react-cicd-docker",
-    accent: "from-violet-500 to-fuchsia-600",
+    github: "https://github.com/utkarshgayguwal/automatic-issue-solving-implementation",
+    accent: "from-cyan-500 to-blue-600",
   },
   {
     title: "Himanshu Photography",
     type: "personal",
     description:
-      "Portfolio site for a photographer built with Django REST Framework and React. Tests and Docker builds via GitHub Actions; Jenkins deploys to AWS.",
-    highlights: ["DRF API", "GitHub Actions", "Jenkins CD"],
-    tech: ["Django REST", "React", "Docker", "Jenkins"],
+      "Portfolio and booking site for a photographer: Django REST Framework + PostgreSQL backend and a React/Vite frontend. GitHub Actions builds and pushes images to GHCR, and Jenkins deploys them to AWS.",
+    highlights: ["DRF API + pytest", "Docker Compose dev & prod", "GitHub Actions → GHCR → Jenkins"],
+    tech: ["Django REST", "React", "PostgreSQL", "Docker", "Nginx", "Jenkins"],
     live: null,
     github: "https://github.com/utkarshgayguwal/himanshu-photography",
     accent: "from-pink-500 to-orange-500",
   },
   {
-    title: "laravel-smart-scaffold",
+    title: "Telegram Video Bot",
     type: "personal",
     description:
-      "Open-source Laravel package on Packagist that automates repetitive boilerplate generation. Published publicly and installed by external developers.",
-    highlights: ["Open source", "Packagist", "Developer tooling"],
-    tech: ["PHP", "Laravel", "Composer"],
+      "A Telegram bot for working with videos straight from a chat. (Edit this description in data.js to match what the bot does.)",
+    highlights: ["Telegram Bot API", "Chat-driven workflow", "Automation"],
+    tech: ["Python", "Telegram Bot API"],
     live: null,
-    github: "https://github.com/utkarshgayguwal",
-    accent: "from-red-500 to-orange-600",
-  },
-  {
-    title: "GitLab Issue-Resolution Agent",
-    type: "personal",
-    description:
-      "Agentic tool that pulls GitLab issues, resolves each on an isolated feature branch, runs the test suite and pushes verified branches for review.",
-    highlights: ["LLM agent", "Auto branches", "Test-verified"],
-    tech: ["Python", "LLM APIs", "GitLab API", "MCP"],
-    live: null,
-    github: "https://github.com/utkarshgayguwal",
-    accent: "from-cyan-500 to-blue-600",
+    github: "https://github.com/utkarshgayguwal/telegram-video-bot",
+    accent: "from-sky-400 to-blue-600",
   },
 ];
+
 
 export const contact = {
   heading: "Let's build something reliable.",
