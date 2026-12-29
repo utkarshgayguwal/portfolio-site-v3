@@ -194,8 +194,19 @@ export const projects = [
     highlights: ["Telegram Bot API", "Chat-driven workflow", "Automation"],
     tech: ["Python", "Telegram Bot API"],
     live: null,
-    github: "https://github.com/utkarshgayguwal/telegram-video-bot",
+    github: null,
     accent: "from-sky-400 to-blue-600",
+  },
+  {
+    title: "Pennywhere",
+    type: "personal",
+    description:
+      "Personal finance web app that turns Bank statement PDFs into a ledger, checks it against the bank's balance, and adds budgets, goals, loan planning and forecasts.",
+    highlights: ["Bank PDFs → double-entry ledger", "MCP server: AI apps see totals only", "400+ backend tests"],
+    tech: ["Laravel 13", "PHP", "MySQL", "React 19", "TypeScript", "MCP"],
+    live: null,
+    github: null,
+    accent: "from-red-800 to-indigo-800",
   },
 ];
 
