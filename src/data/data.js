@@ -190,9 +190,9 @@ export const projects = [
     title: "Telegram Video Bot",
     type: "personal",
     description:
-      "A Telegram bot for working with videos straight from a chat. (Edit this description in data.js to match what the bot does.)",
-    highlights: ["Telegram Bot API", "Chat-driven workflow", "Automation"],
-    tech: ["Python", "Telegram Bot API"],
+      "Personal video library bot that uses Telegram as free, unlimited storage. Browse courses, search, stream and download videos right in the chat.",
+    highlights: ["Telegram as the video storage", "Browse, search, stream & download", "Local Bot API in Docker"],
+    tech: ["Python", "python-telegram-bot", "Docker", "Flask", "Vercel"],
     live: null,
     github: null,
     accent: "from-sky-400 to-blue-600",
