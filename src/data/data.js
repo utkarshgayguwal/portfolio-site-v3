@@ -201,11 +201,11 @@ export const projects = [
     title: "Pennywhere",
     type: "personal",
     description:
-      "Personal finance web app that turns Bank statement PDFs into a ledger, checks it against the bank's balance, and adds budgets, goals, loan planning and forecasts.",
-    highlights: ["Bank PDFs → double-entry ledger", "MCP server: AI apps see totals only", "400+ backend tests"],
-    tech: ["Laravel 13", "PHP", "MySQL", "React 19", "TypeScript", "MCP"],
+      "Personal finance web app that turns bank statement PDFs into a ledger, checks it against the bank's balance, and adds budgets, goals, loan planning and forecasts. Runs with one Docker Compose command, and GitHub Actions checks every change.",
+    highlights: ["Bank PDFs → double-entry ledger", "MCP server: AI apps see totals only", "Docker for dev & production", "CI: lint → test → Trivy scan → GHCR", "590+ automated tests"],
+    tech: ["Laravel 13", "PHP", "MySQL", "React 19", "TypeScript", "MCP", "Docker", "Nginx", "GitHub Actions"],
     live: null,
-    github: null,
+    github: "https://github.com/utkarshgayguwal/Pennywhere",
     accent: "from-red-800 to-indigo-800",
   },
 ];
