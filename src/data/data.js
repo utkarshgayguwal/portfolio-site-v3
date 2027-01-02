@@ -176,14 +176,14 @@ export const projects = [
     accent: "from-cyan-500 to-blue-600",
   },
   {
-    title: "Himanshu Photography",
+    title: "Himanshu Photography 25",
     type: "personal",
     description:
-      "Portfolio and booking site for a photographer: Django REST Framework + PostgreSQL backend and a React/Vite frontend. GitHub Actions builds and pushes images to GHCR, and Jenkins deploys them to AWS.",
-    highlights: ["DRF API + pytest", "Docker Compose dev & prod", "GitHub Actions → GHCR → Jenkins"],
-    tech: ["Django REST", "React", "PostgreSQL", "Docker", "Nginx", "Jenkins"],
-    live: null,
-    github: "https://github.com/utkarshgayguwal/himanshu-photography",
+      "Portfolio website for a photographer. Visitors browse galleries by category, watch reels, read about services and reviews, and send booking enquiries straight to WhatsApp.",
+    highlights: ["Booking enquiries via WhatsApp", "Automated photo & reel optimisation", "Content API ready, with static fallback"],
+    tech: ["React 19", "Vite", "Tailwind CSS 4", "Motion", "Lenis", "Vercel"],
+    live: "https://himanshu-photography-25.vercel.app",
+    github: "https://github.com/utkarshgayguwal/himanshu-photography-25",
     accent: "from-pink-500 to-orange-500",
   },
   {
