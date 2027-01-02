@@ -16,7 +16,7 @@ export const personal = {
   photo: "profile.jpg",
   resumes: [
     { label: "Laravel Resume", file: "resumes/Utkarsh_Gayguwal_Laravel_Developer.pdf" },
-    { label: "Python Resume", file: "resumes/Utkarsh_Gayguwal_Python_Developer_Resume.pdf" },
+    // Hidden until the PDF is updated: { label: "Python Resume", file: "resumes/Utkarsh_Gayguwal_Python_Developer_Resume.pdf" },
   ],
   availability: "Open to backend roles",
 };
